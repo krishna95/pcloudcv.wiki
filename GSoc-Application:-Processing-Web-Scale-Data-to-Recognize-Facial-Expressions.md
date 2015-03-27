@@ -1,4 +1,4 @@
-1. #Contact Information#
+#Contact Information#
 1. Name : Krishna Bagadia   
 2. Email : <krishnab.iitkgp@gmail.com>   
 3. GitHub user ID : [**@krishna95**](https://github.com/krishna95)  
@@ -6,7 +6,14 @@
 
 #Education#
   I am a second year undergraduate student of the Department of Computer Science and Engineering at IIT Kharagpur. I am also a member of the software team of [Autonomous Ground Vehicle (AGV) Research Group](http://www.agv.iitkgp.ac.in/>), IIT Kharagpur where I have worked on Computer Vision and Machine Learning.  
-  I have taken courses like Programming and Data Structures, Discrete Structures, Introduction to Algorithms, Software Engineering in Computer Science, and Mathematics-I and II, Probability and Statistics in Mathematics.
+  I have taken following courses
+
+  - Programming and Data Structures
+  - Discrete Structures
+  - Introduction to Algorithms
+  - Software Engineering
+  - Mathematics-I and II
+  - Probability and Statistics in Mathematics.
 
 #Synopsis#
 
