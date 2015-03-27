@@ -191,7 +191,7 @@ To go about the whole task I first need to know what CNN actually was which I le
 ###Step2###
 Then I started to look into caffe and its various documents as was mentioned in the task. 
 
-###Step3### 
+###Step3###
 To understand the various concepts of layers I read about Google Protobuf and the [caffe.proto](https://github.com/BVLC/caffe/blob/master/src/caffe/proto/caffe.proto)
 
 ###Step4###
