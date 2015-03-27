@@ -1,4 +1,4 @@
-#Contact Information#
+1. #Contact Information#
 1. Name : Krishna Bagadia   
 2. Email : <krishnab.iitkgp@gmail.com>   
 3. GitHub user ID : [**@krishna95**](https://github.com/krishna95)  
@@ -147,9 +147,9 @@ The project will create an interface where the person will upload an image or vi
 #Time#
 
   - Due to my end-semester exams starting on 20th April and ending on 28th April, I will be able to start contributing from 29th April.
-  - I will be able to contribute full forty hours a week. In between I will pose the following hindrances 
-      --*7 Days* for [The 23rd Annual Intelligent Ground Vehicle Competition](http://www.igvc.org/) from June 5 - 8. (3 Days for travel making it from 3 to 9)  
-      --*5 Days* for [IISc Undergraduate Summer School on Computer Science](https://www.facebook.com/IISc.CSA.UGSummerSchool.2014) most probably from June 24 - 28.
+  - I will be able to contribute full forty hours a week.
+  - I will not be able to give my full time during *7 Days* for [The 23rd Annual Intelligent Ground Vehicle Competition](http://www.igvc.org/) from June 5 - 8. (3 Days for travel making it from 3 to 9)  
+  - I will also not be able to give my full time during *5 Days* for [IISc Undergraduate Summer School on Computer Science](https://www.facebook.com/IISc.CSA.UGSummerSchool.2014) most probably from June 24 - 28.
   - After the start of next semester which is 10th July,2015 I will be able to still contribute 40 hours a week because I will not have any test or examinations during the next one and half month.
 
 #Motivation#
