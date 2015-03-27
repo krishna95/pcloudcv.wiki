@@ -183,4 +183,69 @@ Apart from contributing to [AGV](https://github.com/AGV-IIT-KGP) and its various
 
 #Progress with the Task#
 
-I choose    
+I choose CNN task as I want to work on Ideas 3 and 4.
+
+###Step1###
+To go about the whole task I first need to know what CNN actually was which I learned from [cs231n](http://cs231n.github.io/). 
+
+###Step2###
+Then I started to look into caffe and its various documents as was mentioned in the task. 
+
+###Step3### 
+To understand the various concepts of layers I read about Google Protobuf and the [caffe.proto](https://github.com/BVLC/caffe/blob/master/src/caffe/proto/caffe.proto)
+
+###Step4###
+I downloaded the attributes dataset for [clothing](http://www.google.com/url?q=http%3A%2F%2Fwww.stanford.edu%2F~hchen2%2Fdataset%2FClothingAttributeDataset.tar.gz&sa=D&sntz=1&usg=AFQjCNGqHYopVrL6fkNlS1pEy0anzBLd2g) and used Alexnet for my feature extraction purposes.
+
+###Step5###
+
+Now the [tutorial](http://caffe.berkeleyvision.org/gathered/examples/feature_extraction.html) gave me the features that I wanted. But the problem arised when I found that the 
+
+```bash
+find `pwd`/examples/images -type f -exec echo {} \; > examples/_temp/temp.txt
+```
+did not made the file temp with the names of the images in the ascending order.
+
+###Step6###
+
+I wrote a code for sorting the names and add the label 0 in front of each and everybody.
+
+###Step7###
+
+First I divided my dataset into training and testing. As I knew Python and IPython Notebook I started writing the code for the same.
+
+###Step8###
+
+I extracted features for the same using
+```bash
+for line in f:
+    line1 = line.split()
+    net.blobs['data'].data[...] = transformer.preprocess('data', caffe.io.load_image(line1[0]))
+    out = net.forward()
+    feat = (net.blobs['fc7'].data[0])
+    feat1 = (net.blobs['fc8'].data[0]) #Creating a new array each time because feat is the reference of  
+    features_fc7_train.append(feat)           # each time blob changes, the feat also changes. therefore,                                           
+    features_fc8_train.append(feat1)
+    feat = (feat,feat1)
+    features_fc7_fc8_train.append(feat)
+```
+which to my amaze I found that all the sample images contain the same feature vectors(:O). To which I realized that net.blobs always overwrite the information and does not create a new array each time. Hence, I used
+```bash
+for line in f:
+    line1 = line.split()
+    net.blobs['data'].data[...] = transformer.preprocess('data', caffe.io.load_image(line1[0]))
+    out = net.forward()
+    feat = np.array(net.blobs['fc7'].data[0])
+    feat1 = np.array(net.blobs['fc8'].data[0]) #Creating a new array each time because feat is the refer
+    features_fc7_train.append(feat)           # each time blob changes, the feat also changes. therefore, 
+    features_fc8_train.append(feat1)
+    feat = np.append(feat,feat1)
+    features_fc7_fc8_train.append(feat)
+```
+to rectify the code.
+
+###Step8###
+
+I implemented the code and trained it on different classifiers using sklearn library.
+
+The implementation of my code can be found [here](https://github.com/krishna95/caffe/tree/task/examples/task).
