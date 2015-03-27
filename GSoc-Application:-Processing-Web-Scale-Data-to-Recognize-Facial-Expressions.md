@@ -6,8 +6,8 @@
 
 #Education#
   I am a second year undergraduate student of the Department of Computer Science and Engineering at IIT Kharagpur. I am also a member of the software team of [Autonomous Ground Vehicle (AGV) Research Group](http://www.agv.iitkgp.ac.in/>), IIT Kharagpur where I have worked on Computer Vision and Machine Learning.  
-  I have taken following courses
-
+ 
+I have taken following relevant courses
   - Programming and Data Structures
   - Discrete Structures
   - Introduction to Algorithms
@@ -124,7 +124,8 @@ The project will create an interface where the person will upload an image or vi
 
 #### Week 4 and Week 5  
   - Implementation of the algorithm using Python and [protobuf](https://developers.google.com/protocol-buffers/). 
-  - Extraction of features from various layers of the algorithms and its classification on various classifiers. Finally, comparing the results obtained. 
+  - Extraction of features from various layers of the algorithms and its classification on various classifiers. Finally, comparing the results obtained.
+  - Formatting the various datasets into the required format. 
  
 #### Week 6
   - If the algorithm does not provide the required accuracy, then finding new CNNs and incorporating the previous techniques. Changing the algorithms according the suggestions acquired.
