@@ -139,15 +139,10 @@ The project will create an interface where the person will upload an image or vi
 #### Buffer Period and Week 13
   - cleaning up the code, fixing bugs, documentation
   - addition of more tests, examples and everything that's pending
-  - Make sure the installation works on all systems
 
 #### Post GSoC
   - I will try to complete within the next few weeks, if not completed.
   - I will work on integrating some other Computer Vision Problems like Scene Recognition.
-
-1. What is one long-term vision for something you'd like scientific software to be able to do.  Think big picture, not necessarily realistic in the short term.  
-  A time when the software is so intelligent that the programmer/user need not worry about anything other than the algorithm (s)he is going to use. Nothing like what platform will it run on, how large values can it handle, what are the data structures it is going to use, what libraries does it have, etc. The software just gets the job done with the least effort on the user side. All the low level implementations are taken care by the software.  
-  A very good measure would be that the code for the algorithm that the user came up with, occupies lesser number of lines than the number of lines (s)he would use in plain language to explain it to a colleague, and the code is just as understandable as the natural language.
 
 #Time#
 
