@@ -19,21 +19,19 @@ I have taken following relevant courses
 
 I am aiming to integrate Ideas [3 and 4](https://docs.google.com/document/d/1QX9Dq1WTwVCc3PB14F6Iyf9tii1zM20Gil78iX_6qCc/edit) i.e. Processing Large web-scale Data to solve interesting computer vision problems and repository for computer vision tutorials and a go-to knowledge base for all things related to vision for creating an interface for *human face analysis and mood detection*.
 
-I will explain my project details in the later sections of the proposal.
-
 #Benefits for the Users#
 
-We, humans are very emotional and our emotions affects the way we work, play and interact with environment. The emotions of a human being act as a best source of information as to whether they enjoy doing a particular task or not. Some of the important benefits include:
+I want to Facial Recognition because of the following advantages it provides. Some of the important benefits include:
 
-1. Facial Analysis improves human-computer and human-human interaction- For example, during a chat between two friends, the computer can automatically detect the mood of the user and modify it to express the desired feeling. 
+1. Facial Analysis improves human-computer and human-human interaction- For example, during a chat between two friends, the computer can automatically detect the mood of the user and modify the text by adding the symbols of expressions at the end of each line to express the desired feeling. 
 
-1. Advantage for Manufacturers and Good Producers- Humans often are sensitive to the feelings of other persons and thus, a producer may possibly not hear the ground truth about their respective products. Thus, Facial Analysis is a way that many producers use to check the credibility of their products.
+1. Advantage for Manufacturers and Good Producers- Humans often are sensitive to the feelings of other persons and thus, a producer may possibly not hear the ground truth about their respective products. Thus, Facial Analysis is a way to check the credibility of their product through Online Marketing.
 
-1. It is an important aspect of Affective Computing.
+1. It is an important aspect of Affective Computing as Affective computing is human-computer interaction in which a device has the ability to detect and appropriately respond to its user's emotions and other stimuli. A computing device with this capacity could gather cues to user emotion from a variety of sources.
 
-1. It is also necessary for treatment of people with psycho-affective illness(e.g. autism).
+1. The recognition of emotion from facial expression has been the focus of a large number of psychological studies over the past several decades, complemented more recently by a wealth of neurobiological findings from experiments involving lesions, electroencephalography (EEG, event-related potential [ERP]), magnetoencephalography (MEG), positron emission tomography (PET), and functional magnetic resonance imaging (fMRI)..
 
-1. It can also be used by an employer for monitoring the work of his/her employees.
+1. It can also be used by an employer for monitoring the work of his/her employees- He can use it during Video Surveillance.
 
 1. It acts as a major tool for assessing the performance of Distance Learning.
 
@@ -44,7 +42,7 @@ We, humans are very emotional and our emotions affects the way we work, play and
 The project aims at not only building a web interface for human face analysis and mood detection but also making interactive tutorial that explains the same and its background. Facial expression analysis has been attracting considerable attention in the advancement of human-machine interface since it provides a natural and efﬁcient way to communicate between humans. Some application areas related to face and its expressions include personal identiﬁcation and access control, video phone and teleconferencing, forensic applications, human-computer interaction, automated surveillance, cosmetology, and so on.
 
 Paul Ekman's six universal emotions includes surprise, anger, disgust, fear, happiness, sadness.
-Most of the current state-of-the-art techniques for facial expression detection revolves only around these six emotions. Some of them are:
+Some of the techniques for facial expression detection revolves only around these six emotions. Some of them are:
 
 1. Finding face from image using skin filter, using L1 and L2 distances between eyebrows, eyes, nose and lips for features and then classifying it using an SVM. The paper describing the approach can be found [here](http://arxiv.org/pdf/1305.2827.pdf).
 
@@ -52,7 +50,7 @@ Most of the current state-of-the-art techniques for facial expression detection 
 
 1. [Fuzzy](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4801654) based approach Emotion Recognition.
 
-These methods are extremely good but they are outperformed significantly by methods based on Deep Learning specifically [CNN](http://cs231n.github.io/). Some of the methods include using two convolutional layers and two max-pooling layers for emotion detection. Some of the papers regarding this are:
+These methods are extremely good but they are outperformed significantly by methods based on Deep Learning specifically [Convolutional Neural Networks(CNN)](http://cs231n.github.io/). Some of the methods include using two convolutional layers and two max-pooling layers for emotion detection. Some of the papers regarding this are:
 
 1. [A Deep Learning Approach for Subject Independent Emotion
 Recognition from Facial Expressions](http://www.wseas.us/e-library/conferences/2013/Budapest/IPASRE/IPASRE-11.pdf)
@@ -66,9 +64,9 @@ Recognition from Facial Expressions](http://www.wseas.us/e-library/conferences/2
 1. [Facial Image Processing with CNN](https://books.google.co.in/books?id=KflvrMCXGYQC&pg=PA97&lpg=PA97&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=4vniG2RonZ&sig=Grar-LAQGqkDNHNsikepCx0TeOc&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CEwQ6AEwBw#v=onepage&q&f=false)
 
 
-All the above papers and books clearly demarcate the fact that Deep Learning significantly outperforms all other methods. This is because CNN acts as a visual cortex. 
+All the above papers and books clearly demarcate the fact that Deep Learning significantly outperforms all other methods.
 
-Using the above papers on Facial Emotion Detection, I am planning to use the infrastructure provided to us by [Caffe](https://github.com/BVLC/caffe) in order to implement the above mentioned CNNs. Since, this is an experiment based project I will also try different modifications like extraction of features from different layers and do their training on different classifiers. I will also incorporate various old models for this type of Classification like Bayesian Neural Networks. I will be using Python for the same and then port it into Matlab.
+Using the all the above papers on Facial Emotion Detection, I am planning to use the infrastructure provided to us by [Caffe](https://github.com/BVLC/caffe) in order to implement the above mentioned CNNs. Since, this is an experiment based project I will also try different modifications like extraction of features from different layers and do their training on different classifiers. I will also incorporate various old models for this type of Classification like Bayesian Neural Networks. I will be using Python for the same and then port it into Matlab.
   
 The project also involves creation of web interface for the project that could be similar to the one as given [here](http://cloudcv.org/classify/). I am also planning that the user should also be allowed to give video as an input for the same. The back end of the webpage will convert this video into a sequence of images and will classify each image individually. This could be done with the help of D3.js. Thus, the flow will be something like this:
 
@@ -96,9 +94,9 @@ After Feature Extraction, we need a classifier to classify the data. Here, on al
 
 ##Output##
 
-If the input to the model is an image, then output will be an image at side out of which will be displayed the various labels and their respective confidences. If the input is a video, then output will be another video with a label with the highest confidence in each frame as its tag.
+If the input to the model is an image, then output will be an image, besides which will be displayed the various labels and their respective confidences. If the input is a video, then output will be another video with a label with the highest confidence in each frame as its tag.
 
-After the creation of this web interface, the project aims at building an interactive tutorial for the same, because I believe that users should know what they are doing and how a particular thing works. For example, If I am using Caffe for my project, then I should first be aware about how Caffe works and not use it blindly. Hence, for this reason, I am planning to write the tutorials on Face Detection, and Facial Expression Recognition. Th tutorials will be made interactive with the use of D3.js and will contain the details of the features that are being used for classification. These tutorials will also explain why these features work better and will also compare the results from other selected features and classifiers. In order to make the tutorial interactive, I am planning to use the following things:
+After the creation of this web interface, the project aims at building an interactive tutorial for the same, because I believe that users should know what they are doing and how a particular thing works. For example, If I am using Caffe for my project, then I should first be aware about how Caffe works and not use it blindly. Hence, for this reason, I am planning to write the tutorials on Face Detection, and Facial Expression Recognition. The tutorials will be made interactive with the use of D3.js and will contain the details of the features that are being used for classification. These tutorials will also explain why these features work better and will also compare the results from other selected features and classifiers. In order to make the tutorial interactive, I am planning to use the following things:
 
 1. The tutorial will be in the question-answer form.
 
@@ -149,7 +147,6 @@ The project will create an interface where the person will upload an image or vi
   - addition of more tests, examples and everything that's pending
 
 #### Post GSoC
-  - I will try to complete within the next few weeks, if not completed.
   - I will work on integrating some other Computer Vision Problems like Scene Recognition.
 
 #Time#
@@ -162,7 +159,7 @@ The project will create an interface where the person will upload an image or vi
 
 #Motivation#
 
-Right from the beginning, I have developed a huge interest in Research related to Computer Vision. After doing the relevant course from [Caltech](https://work.caltech.edu/telecourse.html), I could understand that Machine Learning is the best area to advance in order to tackle the problems and challenges that Computer Vision faces. I am a part of Autonomous Ground Vehicle, IIT Kharagpur where I am a Machine Learning and Computer Vision Member. I have implemented various papers to tackle the problems related to Obstacle and Lane Detection. In the month of March, I was introduced to CloudCV by my senior [Mr. Kumar Krishna Agarwal](https://kumarkrishna.github.io/) as he thought that it was related to the same interests that I cater. I wanted to contibute to the open source community and with GSoC coming , I thought it is the best possible time to start contributing to CloudCV. Then, I started solving task as given to us and became interested in the same.
+Right from the beginning, I have developed a huge interest in Research related to Computer Vision. After doing the relevant course from [Caltech](https://work.caltech.edu/telecourse.html), I could understand that Machine Learning is the best area to advance in order to tackle the problems and challenges that Computer Vision faces. I am a part of Autonomous Ground Vehicle, IIT Kharagpur where I am a Machine Learning and Computer Vision Member. I have implemented various papers to tackle the problems related to Obstacle and Lane Detection. In the month of March, I was introduced to CloudCV by my senior [Mr. Kumar Krishna Agarwal](https://kumarkrishna.github.io/) as he thought that it was related to the same interests that I cater. I wanted to contribute to the open source community and with GSoC coming , I thought it is the best possible time to start contributing to CloudCV. Then, I started solving task as given to us and became interested in the same.
 
 After successfully completing the project, apart from getting a huge relief I will also want the mentors to let me contribute for the rest of time as this organisation not only do research in terms of experimenting new stuff but also caters to the need of people which are in need of implementation of these algorithms like I was(:P).
 
@@ -180,7 +177,7 @@ I have been working with Computer Vision for the past two years now and I develo
 
 I am also a present member of Team Indic View which aims at a building an application that analyses image and converts the text in the image from Indic Languages(like Sanskrit, Hindi) to Foreign Languages. This project is sponsored by Google, India under the head of IIT Pilot programme. I have implemented skew correction techniques, deblurring techniques and bounding blocks algorithms as the subtasks for the same.
 
-#Open Source Contibutions#
+#Open Source Contributions#
 
 Apart from contributing to [AGV](https://github.com/AGV-IIT-KGP) and its various repos, I haven't contributed to any other Open Source organisation yet.
 
