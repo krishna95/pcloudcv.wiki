@@ -5,7 +5,8 @@
 4. Location : [IIT Kharagpur, India, UTC+5:30](http://iitkgp.ac.in/)
 
 #Education#
-  I am a second year undergraduate student of the Department of Computer Science and Engineering at IIT Kharagpur. I am also a member of the software team of [Autonomous Ground Vehicle (AGV) Research Group](http://www.agv.iitkgp.ac.in/>), IIT Kharagpur where I have worked on Computer Vision and Machine Learning.  
+  I am a second year undergraduate student majoring in Computer Science at Indian Institute of Technology, Kharagpur. Being a machine-vision enthusiast, I have been a member at the software team of [Autonomous Ground Vehicle (AGV) Research Group](http://www.agv.iitkgp.ac.in/>), IIT Kharagpur working on Computer Vision and Machine Learning.  
+
   I have taken following courses
 
   - Programming and Data Structures
@@ -17,19 +18,21 @@
 
 #Synopsis#
 
-I am aiming to integrate Ideas [3 and 4](https://docs.google.com/document/d/1QX9Dq1WTwVCc3PB14F6Iyf9tii1zM20Gil78iX_6qCc/edit) i.e. Processing Large web-scale Data to solve interesting computer vision problems and repository for computer vision tutorials and a go-to knowledge base for all things related to vision for creating an interface for *human face analysis and mood detection*.
+The internet era and shifting focus on virtual and intelligent systems, there has been an exponential growth in the amount of data available for analyzing. The current advancements in the field of Computer Vision, have also seen an increasing dependency on learning based algorithms. As a result, dealing with such large data often becomes unfeasible for many researchers, and a good amount of resources are spent or trying to replicate results from state-of-the-art research papers. Under such circumstances, [CloudCV](www.cloudcv.org) offers a great opportunity of standardizing results for the vision community and providing researchers to develop on algorithms rather than reproducing previous results.
+
+As a part of this GSoC project, my primary goal is to extend the fundamental functionality supported by CloudCV. This includes processing large web-scale data to solve computer vision problems, while maintaining a repository for computer vision tutorials for reference of educationists and people new to the domain of Computer Vision. In this context my focus would be on creating an interface for *human face analysis and mood detection*with a go-to knowledge base for algorithms related to the same. [ [3 and 4] ](https://docs.google.com/document/d/1QX9Dq1WTwVCc3PB14F6Iyf9tii1zM20Gil78iX_6qCc/edit) 
 
 I will explain my project details in the later sections of the proposal.
 
 #Benefits for the Users#
 
-We, humans are very emotional and our emotions affects the way we work, play and interact with environment. The emotions of a human being act as a best source of information as to whether they enjoy doing a particular task or not. Some of the important benefits include:
+Humans are very emotional and our emotions affects the way we work, play and interact with environment. It allows to implictly communicate our response and express our opinions. Emotions are often a great source of information as to whether we enjoy doing a particular task or not. The ability to detect moods and emotions from images / videos can be largely beneficial:
 
 1. Facial Analysis improves human-computer and human-human interaction- For example, during a chat between two friends, the computer can automatically detect the mood of the user and modify it to express the desired feeling. 
 
-1. Advantage for Manufacturers and Good Producers- Humans often are sensitive to the feelings of other persons and thus, a producer may possibly not hear the ground truth about their respective products. Thus, Facial Analysis is a way that many producers use to check the credibility of their products.
+1. Advantage for Manufacturers and Goods Producers- Humans often are sensitive to the feelings of other persons and thus, a producer may possibly not hear the ground truth about their respective products. Thus, Facial Analysis is a way that many producers use to check the credibility of their products.
 
-1. It is an important aspect of Affective Computing.
+1. It is an important aspect of Affective Computing [ *** Put references. Combine (3,4) and (5,6,7) *** ].
 
 1. It is also necessary for treatment of people with psycho-affective illness(e.g. autism).
 
@@ -66,29 +69,29 @@ Recognition from Facial Expressions](http://www.wseas.us/e-library/conferences/2
 1. [Facial Image Processing with CNN](https://books.google.co.in/books?id=KflvrMCXGYQC&pg=PA97&lpg=PA97&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=4vniG2RonZ&sig=Grar-LAQGqkDNHNsikepCx0TeOc&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CEwQ6AEwBw#v=onepage&q&f=false)
 
 
-All the above papers and books clearly demarcate the fact that Deep Learning significantly outperforms all other methods. This is because CNN acts as a visual cortex. 
+All the above papers and books clearly demarcate the fact that Deep Learning significantly outperforms all other methods. The primary advantage that Deep Learning methods have over the classical techniques is its ability to capture non-linear transformations in a more effective manner.
 
-Using the above papers on Facial Emotion Detection, I am planning to use the infrastructure provided to us by [Caffe](https://github.com/BVLC/caffe) in order to implement the above mentioned CNNs. Since, this is an experiment based project I will also try different modifications like extraction of features from different layers and do their training on different classifiers. I will also incorporate various old models for this type of Classification like Bayesian Neural Networks. I will be using Python for the same and then port it into Matlab.
+Using the above papers on Facial Emotion Detection, I am planning to use the infrastructure provided to us by [Caffe](https://github.com/BVLC/caffe) in order to implement the above mentioned CNNs. Since this is an experiment based project I will also try different modifications like extraction of features from different layers and do their training on different classifiers. I will also incorporate various old models for this type of Classification like Bayesian Neural Networks. I will be using Python for the same and then port it into Matlab.
   
 The project also involves creation of web interface for the project that could be similar to the one as given [here](http://cloudcv.org/classify/). I am also planning that the user should also be allowed to give video as an input for the same. The back end of the webpage will convert this video into a sequence of images and will classify each image individually. This could be done with the help of D3.js. Thus, the flow will be something like this:
 
 ##Input##
 
-The input from the user will be an image or a video containing faces whose expressions, the user is interested to find out. The web interface will be similar to [classification api on Cloudcv](http://cloudcv.org/classify/).
+The input from the user will be an image or a video containing faces whose expressions, the user is interested to find out. The web interface will be similar to [classification API on CloudCV](http://cloudcv.org/classify/).
 
 ##Processing##
 
-The major step involved in the project is processing of the information. Here, I would talk about processing on images because processing on videos comes directly from it.
+The major step involved in the project is processing of the information. Here, I would talk about processing on **images** because processing on videos comes directly from it.
 
 The processing step is divided into three Stages:
 
 ###Face Detection###
 
-The first and foremost thing to do when obtained an image is to localize the face and extract it. This could be easily done with the help of CNNs or we can also use the existing [CloudCV api](http://cloudcv.org/vip/).
+The first and foremost thing to do when obtained an image is to localize the face and extract it. This could be easily done with the help of CNNs or we can also use the existing [CloudCV API](http://cloudcv.org/vip/).
 
 ###Facial Feature Extraction###
 
-After Localisation of face from an image, the next step is to extract features from the images to classify the expressions. These will be done with the help of Caffe model of CNNs and other classification models like SVM's. Here we will try to have the highest accuracy. The datasets for this step are available at [JAFFE Dataset](http://www.kasrl.org/jaffeimages.zip), [kaggle](https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/data), [MMI database](http://mmifacedb.eu/), etc.
+After localisation of face from an image, the next step is to extract features from the images to classify the expressions. These will be done with the help of Caffe model of CNNs and other classification models like SVM's. Here we will try to have the highest accuracy. The datasets for this step are available at [JAFFE Dataset](http://www.kasrl.org/jaffeimages.zip), [kaggle](https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/data), [MMI database](http://mmifacedb.eu/), etc.
 
 ###Classification###
 
@@ -96,9 +99,9 @@ After Feature Extraction, we need a classifier to classify the data. Here, on al
 
 ##Output##
 
-If the input to the model is an image, then output will be an image at side out of which will be displayed the various labels and their respective confidences. If the input is a video, then output will be another video with a label with the highest confidence in each frame as its tag.
+If the input to the model is an image, then output will be an image together with the various labels and their respective confidences. If the input is a video, then output will be another video with a label with the highest confidence in each frame as its tag.
 
-After the creation of this web interface, the project aims at building an interactive tutorial for the same, because I believe that users should know what they are doing and how a particular thing works. For example, If I am using Caffe for my project, then I should first be aware about how Caffe works and not use it blindly. Hence, for this reason, I am planning to write the tutorials on Face Detection, and Facial Expression Recognition. Th tutorials will be made interactive with the use of D3.js and will contain the details of the features that are being used for classification. These tutorials will also explain why these features work better and will also compare the results from other selected features and classifiers. In order to make the tutorial interactive, I am planning to use the following things:
+After the creation of this web interface, the project aims at building an interactive tutorial for the same, because I believe that users should know what they are doing and how a particular thing works. For example, If the user is performing computations based on CAFFE, he should have a basic understanding of the underlying architecture, rather than using it as a black box. For this reason, I am planning to write the tutorials on Face Detection, and Facial Expression Recognition. The tutorials will be made interactive with the use of D3.js and will contain the details of the features that are being used for classification. These tutorials will also explain why these features work better and will also compare the results from other selected features and classifiers. In order to make the tutorial interactive, I am planning to use the following things:
 
 1. The tutorial will be in the question-answer form.
 
@@ -106,7 +109,7 @@ After the creation of this web interface, the project aims at building an intera
 
 1. At each and every point of time, the user will be allowed to upload a test case to see how that part of code works on that case.
 
-At the end of the  day, the tutorials will be able to explain all the important concept related to above mentioned Computer Vision Problems.
+At the end of the  day, the tutorials will be able to explain all the important concept related to above mentioned Computer Vision Problems, the motivation and scope of improvement.
 
 
 #Deliverables#
@@ -115,12 +118,12 @@ The project will create an interface where the person will upload an image or vi
 
 #Project Schedule(Tentative)#
   
-#### Community Bonding period (27th April - 24th May) and Week 1  
-  - I don't know everybody yet, neither did I get enough time to know at least a few developers in the community before the application. This will be a great time to get to know everybody and the fellow students. My summer vacation will start from 29th of April.  
+#### Community Bonding period (27th April - 24th May)  
+  - I don't know everybody yet, neither did I get enough time to communicate properly with the active developers in the community before the application. This will be a great time to get to know everybody and the fellow students. My summer break will start from 29th of April.  
 
-#### Week 2 and Week 3
+#### Week 1 to Week 3
   - I can get up to speed by reading the documentation and getting to know the practices followed in the community. I will also use this time to read the documentation for the tools I will be using, so that I am aware of the best way to achieve the result and make informed decisions.
-  - Apart from this, I will start reading the papers related to above mentioned problem. I will also jolt down the similarities and differences between papers to guess the best possible algorithm.
+  - Apart from this, I will start reading the papers related to above mentioned problem. This would involve discussing the ideas apart from emotion detection, and functionalities which could be added to system with naive implementation.
 
 #### Week 4 and Week 5  
   - Implementation of the algorithm using Python and [protobuf](https://developers.google.com/protocol-buffers/). 
@@ -128,13 +131,13 @@ The project will create an interface where the person will upload an image or vi
  
 #### Week 6
   - If the algorithm does not provide the required accuracy, then finding new CNNs and incorporating the previous techniques. Changing the algorithms according the suggestions acquired.
-  - Start making the front end for the api.
+  - Start making the front end for the API.
 
 ### Week 7 and Week 8
-  - Submission for the api's and code and  writing proper patch for the submission. This could act as my Mid- Term Evaluation
+  - Submission for the API and code and  writing proper patch for the submission. This could act as my Mid- Term Evaluation
 
 #### Testing and Week 9
-  - Documentation of the Code and start writing the api for the tutorials.
+  - Documentation of the Code and start writing the API for the tutorials.
 
 #### Testing, Week 10 and Week 11
   - Writing the code for the the tutorials and running it on the test cases.  
@@ -153,7 +156,7 @@ The project will create an interface where the person will upload an image or vi
 
 #Time#
 
-  - Due to my end-semester exams starting on 20th April and ending on 28th April, I will be able to start contributing from 29th April.
+  - Due to my end-semester exams starting on 20th April and ending on 28th April, I will be able to start contributing actively from 29th April.
   - I will be able to contribute full forty hours a week.
   - I will not be able to give my full time during *7 Days* for [The 23rd Annual Intelligent Ground Vehicle Competition](http://www.igvc.org/) from June 5 - 8. (3 Days for travel making it from 3 to 9)  
   - I will also not be able to give my full time during *5 Days* for [IISc Undergraduate Summer School on Computer Science](https://www.facebook.com/IISc.CSA.UGSummerSchool.2014) most probably from June 24 - 28.
@@ -161,7 +164,7 @@ The project will create an interface where the person will upload an image or vi
 
 #Motivation#
 
-Right from the beginning, I have developed a huge interest in Research related to Computer Vision. After doing the relevant course from [Caltech](https://work.caltech.edu/telecourse.html), I could understand that Machine Learning is the best area to advance in order to tackle the problems and challenges that Computer Vision faces. I am a part of Autonomous Ground Vehicle, IIT Kharagpur where I am a Machine Learning and Computer Vision Member. I have implemented various papers to tackle the problems related to Obstacle and Lane Detection. In the month of March, I was introduced to CloudCV by my senior [Mr. Kumar Krishna Agarwal](https://kumarkrishna.github.io/) as he thought that it was related to the same interests that I cater. I wanted to contibute to the open source community and with GSoC coming , I thought it is the best possible time to start contributing to CloudCV. Then, I started solving task as given to us and became interested in the same.
+Right from the beginning, I have developed a huge interest in Research related to Computer Vision. After doing the relevant course from [Caltech](https://work.caltech.edu/telecourse.html), I could understand that Machine Learning is the best area to advance in order to tackle the problems and challenges that Computer Vision faces. I am a part of Autonomous Ground Vehicle, IIT Kharagpur where I am a Machine Learning and Computer Vision Member. I have implemented various papers to tackle the problems related to Obstacle and Lane Detection. In the month of March, I was introduced to CloudCV by my senior [Kumar Krishna Agarwal](https://kumarkrishna.github.io/) as he thought that it was related to the same interests that I cater. I wanted to contibute to the open source community and with GSoC coming , I thought it is the best possible time to start contributing to CloudCV. Then, I started solving task as given to us and became interested in the same.
 
 After successfully completing the project, apart from getting a huge relief I will also want the mentors to let me contribute for the rest of time as this organisation not only do research in terms of experimenting new stuff but also caters to the need of people which are in need of implementation of these algorithms like I was(:P).
 
@@ -248,6 +251,6 @@ to rectify the code.
 
 ###Step8###
 
-I implemented the code and trained it on different classifiers using sklearn library.
+I implemented the code and trained it on different classifiers using scikit-learn library.
 
 The implementation of my code can be found [here](https://github.com/krishna95/caffe/tree/task/examples/task).
