@@ -10,7 +10,7 @@
 
 #Synopsis#
 
-I am aiming to integrate Ideas #3 and #4 i.e. Processing Large web-scale Data to solve interesting computer vision problems and repository for computer vision tutorials and a go-to knowledge base for all things related to vision for creating an interface for *human face analysis*.
+I am aiming to integrate Ideas [3 and 4](https://docs.google.com/document/d/1QX9Dq1WTwVCc3PB14F6Iyf9tii1zM20Gil78iX_6qCc/edit) i.e. Processing Large web-scale Data to solve interesting computer vision problems and repository for computer vision tutorials and a go-to knowledge base for all things related to vision for creating an interface for *human face analysis*.
 
 I will explain my project details in the later sections of the proposal.
 
