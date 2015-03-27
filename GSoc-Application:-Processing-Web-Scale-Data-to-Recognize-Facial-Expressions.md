@@ -10,13 +10,13 @@
 
 #Synopsis#
 
-I am aiming to integrate Ideas [3 and 4](https://docs.google.com/document/d/1QX9Dq1WTwVCc3PB14F6Iyf9tii1zM20Gil78iX_6qCc/edit) i.e. Processing Large web-scale Data to solve interesting computer vision problems and repository for computer vision tutorials and a go-to knowledge base for all things related to vision for creating an interface for *human face analysis*.
+I am aiming to integrate Ideas [3 and 4](https://docs.google.com/document/d/1QX9Dq1WTwVCc3PB14F6Iyf9tii1zM20Gil78iX_6qCc/edit) i.e. Processing Large web-scale Data to solve interesting computer vision problems and repository for computer vision tutorials and a go-to knowledge base for all things related to vision for creating an interface for *human face analysis and mood detection*.
 
 I will explain my project details in the later sections of the proposal.
 
 #Benefits for the Users#
 
-We, humans are very emotional and our emotions affects the way we work, play and interact with environment. The emotions of a human being act as a best source of information as to whether they are enjoying doing a particular task or not. Some of the important benefits include:
+We, humans are very emotional and our emotions affects the way we work, play and interact with environment. The emotions of a human being act as a best source of information as to whether they enjoy doing a particular task or not. Some of the important benefits include:
 
 1. Facial Analysis improves human-computer and human-human interaction- For example, during a chat between two friends, the computer can automatically detect the mood of the user and modify it to express the desired feeling. 
 
@@ -47,17 +47,17 @@ Most of the current state-of-the-art techniques for facial expression detection 
 
 These methods are extremely good but they are outperformed significantly by methods based on Deep Learning specifically [CNN](http://cs231n.github.io/). Some of the methods include using two convolutional layers and two max-pooling layers for emotion detection. Some of the papers regarding this are:
 
-1. http://www.wseas.us/e-library/conferences/2013/Budapest/IPASRE/IPASRE-11.pdf
+1. [A Deep Learning Approach for Subject Independent Emotion
+Recognition from Facial Expressions](http://www.wseas.us/e-library/conferences/2013/Budapest/IPASRE/IPASRE-11.pdf)
 
-1. http://delivery.acm.org/10.1145/1560000/1553469/p737-mobahi.pdf?ip=203.110.247.221&id=1553469&acc=ACTIVE%20SERVICE&key=045416EF4DDA69D9%2EA3AF15239BC08E05%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=481934477&CFTOKEN=43185384&__acm__=1427455963_6f08ae9ef52cc57b31eb6fd95f051efd
+1. [Deep Learning from temporal coherence in a video](http://delivery.acm.org/10.1145/1560000/1553469/p737-mobahi.pdf?ip=203.110.247.221&id=1553469&acc=ACTIVE%20SERVICE&key=045416EF4DDA69D9%2EA3AF15239BC08E05%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=481934477&CFTOKEN=43185384&__acm__=1427455963_6f08ae9ef52cc57b31eb6fd95f051efd)
 
-1. https://books.google.co.in/books?id=YQt8oeJ4D5UC&pg=PA558&lpg=PA558&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=BH781KXfKm&sig=RZUZn8U2DRW932yPhSN7QtVuUm0&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CDAQ6AEwAg#v=onepage&q=detection%20of%20facial%20expressions%20of%20emotions%20using%20CNN&f=false
+1. [Subject Independent Facial Expression Recognition with robust Face Detection using a CNN](https://books.google.co.in/books?id=YQt8oeJ4D5UC&pg=PA558&lpg=PA558&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=BH781KXfKm&sig=RZUZn8U2DRW932yPhSN7QtVuUm0&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CDAQ6AEwAg#v=onepage&q=detection%20of%20facial%20expressions%20of%20emotions%20using%20CNN&f=false)
 
-1. http://hci.iwr.uni-heidelberg.de/publications/dip/2002/ICPR2002/DATA/04_2_4.PDF
+1. Robust Face Analysis using CNN(http://hci.iwr.uni-heidelberg.de/publications/dip/2002/ICPR2002/DATA/04_2_4.PDF)
 
-1. https://books.google.co.in/books?id=KflvrMCXGYQC&pg=PA97&lpg=PA97&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=4vniG2RonZ&sig=Grar-LAQGqkDNHNsikepCx0TeOc&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CEwQ6AEwBw#v=onepage&q&f=false
+1. Facial Image Processing with CNN(https://books.google.co.in/books?id=KflvrMCXGYQC&pg=PA97&lpg=PA97&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=4vniG2RonZ&sig=Grar-LAQGqkDNHNsikepCx0TeOc&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CEwQ6AEwBw#v=onepage&q&f=false)
 
-1. http://www.sciencedirect.com/science/article/pii/S0893608003001151
 
 All the above papers and books clearly demarcate the fact that Deep Learning significantly outperforms all other methods. This is because CNN acts as a visual cortex. 
 
