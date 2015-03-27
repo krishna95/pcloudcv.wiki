@@ -54,9 +54,9 @@ Recognition from Facial Expressions](http://www.wseas.us/e-library/conferences/2
 
 1. [Subject Independent Facial Expression Recognition with robust Face Detection using a CNN](https://books.google.co.in/books?id=YQt8oeJ4D5UC&pg=PA558&lpg=PA558&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=BH781KXfKm&sig=RZUZn8U2DRW932yPhSN7QtVuUm0&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CDAQ6AEwAg#v=onepage&q=detection%20of%20facial%20expressions%20of%20emotions%20using%20CNN&f=false)
 
-1. Robust Face Analysis using CNN(http://hci.iwr.uni-heidelberg.de/publications/dip/2002/ICPR2002/DATA/04_2_4.PDF)
+1. [Robust Face Analysis using CNN](http://hci.iwr.uni-heidelberg.de/publications/dip/2002/ICPR2002/DATA/04_2_4.PDF)
 
-1. Facial Image Processing with CNN(https://books.google.co.in/books?id=KflvrMCXGYQC&pg=PA97&lpg=PA97&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=4vniG2RonZ&sig=Grar-LAQGqkDNHNsikepCx0TeOc&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CEwQ6AEwBw#v=onepage&q&f=false)
+1. [Facial Image Processing with CNN](https://books.google.co.in/books?id=KflvrMCXGYQC&pg=PA97&lpg=PA97&dq=detection+of+facial+expressions+of+emotions+using+CNN&source=bl&ots=4vniG2RonZ&sig=Grar-LAQGqkDNHNsikepCx0TeOc&hl=en&sa=X&ei=0kcVVbzpBMarmAXOoYHgDA&ved=0CEwQ6AEwBw#v=onepage&q&f=false)
 
 
 All the above papers and books clearly demarcate the fact that Deep Learning significantly outperforms all other methods. This is because CNN acts as a visual cortex. 
